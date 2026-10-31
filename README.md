@@ -3,6 +3,8 @@
 Welcome to my corner of GitHub!  
 I’m a Computer Science student exploring the intersection of **software development** and **creative problem solving**.
 
+[![XERJ Corpus Hub contributor](https://hub.xerj.org/contributors/ahsan-tariq-09/badge.svg)](https://hub.xerj.org/contributors/ahsan-tariq-09)
+
 ---
 
 # 🌐 Portfolio
