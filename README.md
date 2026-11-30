@@ -27,7 +27,6 @@ I’m a Computer Science student exploring the intersection of **software develo
 - Small experiments with Python for quick ideas and automation.  
 - Building my problem-solving skills through coding challenges and competitions.
 - Learning Javascript and React.js for Web-Development to work on Knox Makerspace server
-- Working on Making a Website to help Freshman with career and course navigation and guidance at Knox College
 
 ---
 
@@ -35,6 +34,9 @@ I’m a Computer Science student exploring the intersection of **software develo
 - [NeurIPS Code Golf](https://github.com/ahsan-500mbps/neurips-2025-google-code-golf-championship) – concise problem-solving in Python.  Developing programs to solve a variety of tasks (all drawn from the ARC-AGI benchmark suite) using the fewest possible number of characters.
 - [KG-RAG-Physio-Chatbot](https://github.com/ahsan-500mbps/KG-RAG-Physio-Chatbot) - Design and Implementation of a Knowledge-Graph-Enhanced Retrieval-Augmented Chatbot System for Physical Therapy (inprogress)
 - [MIPS Simulator](https://github.com/ahsan-tariq-09/MIPS-Simulator) - This project runs a subset of MIPS assembly directly from .asm files (labels supported).
+- [Amazon Forest DL S2](https://github.com/ahsan-tariq-09/amazon-forest-dl-s2) – a deep learning pipeline for detecting forest disturbance in the Brazilian Amazon using Sentinel-2 imagery.
+- [Knox Campus Survival](https://github.com/ahsan-tariq-09/knox-campus-survival) – a Java desktop game about balancing grades, money, and stress during a term at Knox College.
+- [YourLang](https://github.com/ahsan-tariq-09/YourLang-Haskell) – a small JavaScript-style programming language with an interpreter written in Haskell.
 
 ---
 
@@ -42,7 +44,7 @@ I’m a Computer Science student exploring the intersection of **software develo
 
 * Strengthen mastery of **Java, Python, TypeScript/React, and C++**, with a focus on writing cleaner, scalable code.
 * Build deeper fluency in **Haskell** and apply functional-programming patterns to real project architectures.
-* Develop and deploy real systems: the **Knox Makerspace server**, **Freshman guidance website**, and **KG-RAG Physio Chatbot**.
+* Develop and deploy the **Knox Makerspace server** and **KG-RAG Physio Chatbot**.
 * Contribute to open-source or faculty-led research projects to sharpen engineering and collaboration skills.
 
 ---
