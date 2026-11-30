@@ -34,9 +34,6 @@ I’m a Computer Science student exploring the intersection of **software develo
 - [NeurIPS Code Golf](https://github.com/ahsan-500mbps/neurips-2025-google-code-golf-championship) – concise problem-solving in Python.  Developing programs to solve a variety of tasks (all drawn from the ARC-AGI benchmark suite) using the fewest possible number of characters.
 - [KG-RAG-Physio-Chatbot](https://github.com/ahsan-500mbps/KG-RAG-Physio-Chatbot) - Design and Implementation of a Knowledge-Graph-Enhanced Retrieval-Augmented Chatbot System for Physical Therapy (inprogress)
 - [MIPS Simulator](https://github.com/ahsan-tariq-09/MIPS-Simulator) - This project runs a subset of MIPS assembly directly from .asm files (labels supported).
-- [Amazon Forest DL S2](https://github.com/ahsan-tariq-09/amazon-forest-dl-s2) – a deep learning pipeline for detecting forest disturbance in the Brazilian Amazon using Sentinel-2 imagery.
-- [Knox Campus Survival](https://github.com/ahsan-tariq-09/knox-campus-survival) – a Java desktop game about balancing grades, money, and stress during a term at Knox College.
-- [YourLang](https://github.com/ahsan-tariq-09/YourLang-Haskell) – a small JavaScript-style programming language with an interpreter written in Haskell.
 
 ---
 
